@@ -7,6 +7,14 @@
 
 ---
 
+## 🚀 Getting Started
+
+> **📌 Main Analysis File**: [`UIDAI_Hackathon.ipynb`](./UIDAI_Hackathon.ipynb)
+> 
+> This is the primary notebook containing all analysis, visualizations, and insights. Open this file to explore the complete project.
+
+---
+
 ## 📁 Project Structure
 
 ```
@@ -22,7 +30,7 @@ UIDAI Hackathon/
 │   ├── IdeaConcept.md                # Detailed project concept
 │   └── Dataset_Initial_inspection.ipynb
 │
-├── UIDAI_Hackathon.ipynb            # Main analysis notebook
+├── **UIDAI_Hackathon.ipynb**        # 🎯 Main analysis notebook (START HERE)
 ├── District_Mapping.py               # District name standardization (1,212 lines)
 └── README.md
 ```
