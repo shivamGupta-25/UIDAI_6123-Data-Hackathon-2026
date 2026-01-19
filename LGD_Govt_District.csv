@@ -1,0 +1,779 @@
+S No,State Code,State,District LGD Code,District Name,District Name (In Local language),Hierarchy,Short Name of District
+1,35,Andaman and Nicobar Islands,603,Nicobars,NICOBARS,Andaman And Nicobar Islands(State),NIC
+2,35,Andaman and Nicobar Islands,632,North And Middle Andaman,NORTH AND MIDDLE ANDAMAN,Andaman And Nicobar Islands(State),NMA
+3,35,Andaman and Nicobar Islands,602,South Andamans,SOUTH ANDAMANS,Andaman And Nicobar Islands(State),SAS
+4,28,Andhra Pradesh,745,Alluri Sitharama Raju,Alluri Sitharama Raju,Andhra Pradesh(State),LLR
+5,28,Andhra Pradesh,744,Anakapalli,Anakapalli,Andhra Pradesh(State),NKP
+6,28,Andhra Pradesh,502,Ananthapuramu,?????????,Andhra Pradesh(State),ANT
+7,28,Andhra Pradesh,753,Annamayya,Annamayya,Andhra Pradesh(State),NNM
+8,28,Andhra Pradesh,750,Bapatla,Bapatla,Andhra Pradesh(State),BPT
+9,28,Andhra Pradesh,503,Chittoor,CHITTOOR,Andhra Pradesh(State),CHI
+10,28,Andhra Pradesh,747,Dr. B.R. Ambedkar Konaseema,?? ?? ???  ????????? ??????,Andhra Pradesh(State),KNS
+11,28,Andhra Pradesh,505,East Godavari,EAST GODAVARI,Andhra Pradesh(State),EGI
+12,28,Andhra Pradesh,748,Eluru,Eluru,Andhra Pradesh(State),LR
+13,28,Andhra Pradesh,506,Guntur,GUNTUR,Andhra Pradesh(State),GNT
+14,28,Andhra Pradesh,746,Kakinada,Kakinada,Andhra Pradesh(State),KKN
+15,28,Andhra Pradesh,510,Krishna,KRISHNA,Andhra Pradesh(State),KRS
+16,28,Andhra Pradesh,511,Kurnool,KURNOOL,Andhra Pradesh(State),KUR
+17,28,Andhra Pradesh,755,Nandyal,Nandyal,Andhra Pradesh(State),NND
+18,28,Andhra Pradesh,749,Ntr,NTR,Andhra Pradesh(State),TNR
+19,28,Andhra Pradesh,751,Palnadu,Palnadu,Andhra Pradesh(State),PLN
+20,28,Andhra Pradesh,743,Parvathipuram Manyam,Parvathipuram Manyam,Andhra Pradesh(State),PRV
+21,28,Andhra Pradesh,517,Prakasam,PRAKASAM,Andhra Pradesh(State),PRA
+22,28,Andhra Pradesh,519,Srikakulam,SRIKAKULAM,Andhra Pradesh(State),SRK
+23,28,Andhra Pradesh,515,Sri Potti Sriramulu Nellore,???? ?????? ?????????? ????????,Andhra Pradesh(State),NEL
+24,28,Andhra Pradesh,754,Sri Sathya Sai,Sri Sathya Sai,Andhra Pradesh(State),SSS
+25,28,Andhra Pradesh,752,Tirupati,Tirupati,Andhra Pradesh(State),TPT
+26,28,Andhra Pradesh,520,Visakhapatnam,??????????,Andhra Pradesh(State),VSK
+27,28,Andhra Pradesh,521,Vizianagaram,VIZIANAGARAM,Andhra Pradesh(State),VNG
+28,28,Andhra Pradesh,523,West Godavari,?????????????,Andhra Pradesh(State),WGI
+29,28,Andhra Pradesh,504,Y.S.R. Kadapa,??.???.???. ???,Andhra Pradesh(State),CUD
+30,12,Arunachal Pradesh,628,Anjaw,,Arunachal Pradesh(State),ANJ
+31,12,Arunachal Pradesh,787,Bichom,Bichom,Arunachal Pradesh(State),
+32,12,Arunachal Pradesh,229,Changlang,CHANGLANG,Arunachal Pradesh(State),CHG
+33,12,Arunachal Pradesh,230,Dibang Valley,DIBANG VALLEY,Arunachal Pradesh(State),DBN
+34,12,Arunachal Pradesh,231,East Kameng,EAST KAMENG,Arunachal Pradesh(State),EKG
+35,12,Arunachal Pradesh,232,East Siang,EAST SIANG,Arunachal Pradesh(State),ESG
+36,12,Arunachal Pradesh,718,Kamle,KAMLE,Arunachal Pradesh(State),KML
+37,12,Arunachal Pradesh,786,Keyi Panyor,Keyi Panyor,Arunachal Pradesh(State),
+38,12,Arunachal Pradesh,677,Kra Daadi,KRA DAADI,Arunachal Pradesh(State),KRD
+39,12,Arunachal Pradesh,233,Kurung Kumey,KURUNG KUMEY,Arunachal Pradesh(State),KKY
+40,12,Arunachal Pradesh,724,Leparada,LEPARADA,Arunachal Pradesh(State),LPR
+41,12,Arunachal Pradesh,234,Lohit,LOHIT,Arunachal Pradesh(State),LHT
+42,12,Arunachal Pradesh,666,Longding,LONGDING,Arunachal Pradesh(State),LDG
+43,12,Arunachal Pradesh,235,Lower Dibang Valley,LOWER DIBANG VALLEY,Arunachal Pradesh(State),LDV
+44,12,Arunachal Pradesh,719,Lower Siang,LOWER SIANG,Arunachal Pradesh(State),LWR
+45,12,Arunachal Pradesh,236,Lower Subansiri,LOWER SUBANSIRI,Arunachal Pradesh(State),LSI
+46,12,Arunachal Pradesh,678,Namsai,,Arunachal Pradesh(State),NMS
+47,12,Arunachal Pradesh,723,Pakke Kessang,PAKKE KESSANG,Arunachal Pradesh(State),PKK
+48,12,Arunachal Pradesh,237,Papum Pare,PAPUM PARE,Arunachal Pradesh(State),PPM
+49,12,Arunachal Pradesh,725,Shi Yomi,SHI YOMI,Arunachal Pradesh(State),SHY
+50,12,Arunachal Pradesh,679,Siang,,Arunachal Pradesh(State),SAN
+51,12,Arunachal Pradesh,238,Tawang,TAWANG,Arunachal Pradesh(State),TWN
+52,12,Arunachal Pradesh,239,Tirap,TIRAP,Arunachal Pradesh(State),TRP
+53,12,Arunachal Pradesh,240,Upper Siang,UPPER SIANG,Arunachal Pradesh(State),USG
+54,12,Arunachal Pradesh,241,Upper Subansiri,UPPER SUBANSIRI,Arunachal Pradesh(State),USI
+55,12,Arunachal Pradesh,242,West Kameng,WEST KAMENG,Arunachal Pradesh(State),WKG
+56,12,Arunachal Pradesh,243,West Siang,WEST SIANG,Arunachal Pradesh(State),WSG
+57,18,Assam,739,Bajali,,Assam(State),BJL
+58,18,Assam,616,Baksa,,Assam(State),BAK
+59,18,Assam,280,Barpeta,BARPETA,Assam(State),BAR
+60,18,Assam,705,Biswanath,,Assam(State),BSW
+61,18,Assam,281,Bongaigaon,BONGAIGAON,Assam(State),BNG
+62,18,Assam,282,Cachar,CACHAR,Assam(State),CCH
+63,18,Assam,708,Charaideo,,Assam(State),CID
+64,18,Assam,612,Chirang,,Assam(State),CRG
+65,18,Assam,283,Darrang,DARRANG,Assam(State),DRR
+66,18,Assam,284,Dhemaji,DHEMAJI,Assam(State),DHM
+67,18,Assam,285,Dhubri,DHUBURI,Assam(State),DHB
+68,18,Assam,286,Dibrugarh,DIBRUGARH,Assam(State),DBR
+69,18,Assam,299,Dima Hasao,DIMA HASAO,Assam(State),DHO
+70,18,Assam,287,Goalpara,GOALPARA,Assam(State),GLP
+71,18,Assam,288,Golaghat,GOLAGHAT,Assam(State),GLG
+72,18,Assam,289,Hailakandi,HAILAKANDI,Assam(State),HLK
+73,18,Assam,709,Hojai,,Assam(State),HJ
+74,18,Assam,290,Jorhat,JORHAT,Assam(State),JRH
+75,18,Assam,291,Kamrup,KAMRUP,Assam(State),KMP
+76,18,Assam,618,Kamrup Metro,KAMRUP MOHANAGAR,Assam(State),KMT
+77,18,Assam,292,Karbi Anglong,KARBI ANGLONG,Assam(State),KAG
+78,18,Assam,294,Kokrajhar,KOKRAJHAR,Assam(State),KKR
+79,18,Assam,295,Lakhimpur,LAKHIMPUR,Assam(State),LKP
+80,18,Assam,706,Majuli,,Assam(State),MJL
+81,18,Assam,296,Marigaon,MARIGAON,Assam(State),MGN
+82,18,Assam,297,Nagaon,NAGAON,Assam(State),NGN
+83,18,Assam,298,Nalbari,NALBARI,Assam(State),NLB
+84,18,Assam,300,Sivasagar,SIVASAGAR,Assam(State),SVS
+85,22,Chhattisgarh,385,Mahasamund,????????,Chhattisgarh(State),MHS
+86,18,Assam,301,Sonitpur,SONITPUR,Assam(State),SON
+87,18,Assam,707,South Salmara Mancachar,,Assam(State),STH
+88,18,Assam,293,Sribhumi,????????,Assam(State),KGJ
+89,18,Assam,756,Tamulpur,,Assam(State),TML
+90,18,Assam,302,Tinsukia,TINSUKIA,Assam(State),TIN
+91,18,Assam,617,Udalguri,,Assam(State),UDA
+92,18,Assam,710,West Karbi Anglong,,Assam(State),WST
+93,10,Bihar,188,Araria,??????,Bihar(State),ARA
+94,10,Bihar,611,Arwal,????,Bihar(State),ARW
+95,10,Bihar,189,Aurangabad,????????,Bihar(State),AGB
+96,10,Bihar,190,Banka,?????,Bihar(State),BNK
+97,10,Bihar,191,Begusarai,????????,Bihar(State),BSR
+98,10,Bihar,192,Bhagalpur,???????,Bihar(State),BGO
+99,10,Bihar,193,Bhojpur,??????,Bihar(State),BJP
+100,10,Bihar,194,Buxar,?????,Bihar(State),BUX
+101,10,Bihar,195,Darbhanga,??????,Bihar(State),DBG
+102,10,Bihar,196,Gaya,???,Bihar(State),GAY
+103,10,Bihar,197,Gopalganj,????????,Bihar(State),GPG
+104,10,Bihar,198,Jamui,????,Bihar(State),JAM
+105,10,Bihar,199,Jehanabad,????????,Bihar(State),JHB
+106,10,Bihar,200,Kaimur (Bhabua),????? ( ???? ),Bihar(State),KMR
+107,10,Bihar,201,Katihar,??????,Bihar(State),KTR
+108,10,Bihar,202,Khagaria,??????,Bihar(State),KGR
+109,10,Bihar,203,Kishanganj,???????,Bihar(State),KSG
+110,10,Bihar,204,Lakhisarai,???????,Bihar(State),LSR
+111,10,Bihar,205,Madhepura,???????,Bihar(State),MDP
+112,10,Bihar,206,Madhubani,??????,Bihar(State),MDB
+113,10,Bihar,207,Munger,??????,Bihar(State),MNG
+114,10,Bihar,208,Muzaffarpur,??????????,Bihar(State),MUZ
+115,10,Bihar,209,Nalanda,??????,Bihar(State),NLD
+116,10,Bihar,210,Nawada,?????,Bihar(State),NAW
+117,10,Bihar,211,Pashchim Champaran,?????? ???????,Bihar(State),PSC
+118,10,Bihar,212,Patna,????,Bihar(State),PTN
+119,10,Bihar,213,Purbi Champaran,?????? ??????,Bihar(State),PRC
+120,10,Bihar,214,Purnia,????????,Bihar(State),PRN
+121,10,Bihar,215,Rohtas,??????,Bihar(State),RTS
+122,10,Bihar,216,Saharsa,?????,Bihar(State),SHS
+123,10,Bihar,217,Samastipur,?????????,Bihar(State),SMS
+124,10,Bihar,218,Saran,????,Bihar(State),SAR
+125,10,Bihar,219,Sheikhpura,???????,Bihar(State),SHK
+126,10,Bihar,220,Sheohar,?????,Bihar(State),SHH
+127,10,Bihar,221,Sitamarhi,???????,Bihar(State),STM
+128,10,Bihar,222,Siwan,?????,Bihar(State),SWN
+129,10,Bihar,223,Supaul,?????,Bihar(State),SPL
+130,10,Bihar,224,Vaishali,??????,Bihar(State),VSH
+131,4,Chandigarh,44,Chandigarh,CHANDIGARH,Chandigarh(State),CHD
+132,22,Chhattisgarh,646,Balod,?????,Chhattisgarh(State),BLD
+133,22,Chhattisgarh,644,Balodabazar-Bhatapara,??????????-????????,Chhattisgarh(State),BLB
+134,22,Chhattisgarh,649,Balrampur-Ramanujganj,????????-??????????,Chhattisgarh(State),BLM
+135,22,Chhattisgarh,374,Bastar,?????,Chhattisgarh(State),BAS
+136,22,Chhattisgarh,650,Bemetara,???????,Chhattisgarh(State),BEM
+137,22,Chhattisgarh,636,Bijapur,???????,Chhattisgarh(State),BIJ
+138,22,Chhattisgarh,375,Bilaspur,????????,Chhattisgarh(State),BLP
+139,22,Chhattisgarh,376,Dakshin Bastar Dantewada,?????? ????? ????????,Chhattisgarh(State),DNT
+140,22,Chhattisgarh,377,Dhamtari,?????,Chhattisgarh(State),DMT
+141,22,Chhattisgarh,378,Durg,?????,Chhattisgarh(State),DRG
+142,22,Chhattisgarh,645,Gariyaband,????????,Chhattisgarh(State),GRY
+143,22,Chhattisgarh,734,Gaurela-Pendra-Marwahi,??????-???????-??????,Chhattisgarh(State),GRL
+144,22,Chhattisgarh,379,Janjgir-Champa,??????? - ??????,Chhattisgarh(State),JCH
+145,22,Chhattisgarh,380,Jashpur,?????,Chhattisgarh(State),JSH
+146,22,Chhattisgarh,382,Kabeerdham,???????,Chhattisgarh(State),KDM
+147,22,Chhattisgarh,759,Khairagarh-Chhuikhadan-Gandai,??????-???????-????,Chhattisgarh(State),KCG
+148,22,Chhattisgarh,643,Kondagaon,?????????,Chhattisgarh(State),KON
+149,22,Chhattisgarh,383,Korba,?????,Chhattisgarh(State),KRB
+150,22,Chhattisgarh,384,Korea,??????,Chhattisgarh(State),KOR
+151,22,Chhattisgarh,760,Manendragarh-Chirmiri-Bharatpur(M C B),??????????-???????-??????(??.??.??.),Chhattisgarh(State),MNN
+152,22,Chhattisgarh,761,Mohla-Manpur-Ambagarh Chouki,?????-??????-??????? ????,Chhattisgarh(State),MHL
+153,22,Chhattisgarh,647,Mungeli,???????,Chhattisgarh(State),MUN
+154,22,Chhattisgarh,637,Narayanpur,?????????,Chhattisgarh(State),NRY
+155,22,Chhattisgarh,386,Raigarh,?????,Chhattisgarh(State),RGR
+156,22,Chhattisgarh,387,Raipur,??????,Chhattisgarh(State),RPR
+157,22,Chhattisgarh,388,Rajnandgaon,??????????,Chhattisgarh(State),RJN
+158,22,Chhattisgarh,762,Sakti,?????,Chhattisgarh(State),SKT
+159,22,Chhattisgarh,763,Sarangarh-Bilaigarh,??????-???????,Chhattisgarh(State),SRB
+160,22,Chhattisgarh,642,Sukma,?????,Chhattisgarh(State),SKM
+161,22,Chhattisgarh,648,Surajpur,???????,Chhattisgarh(State),SRJ
+162,22,Chhattisgarh,389,Surguja,??????,Chhattisgarh(State),SRG
+163,22,Chhattisgarh,381,Uttar Bastar Kanker,????? ????? ??????,Chhattisgarh(State),KNK
+164,7,Delhi,77,Central,CENTRAL,Delhi(State),CNT
+165,7,Delhi,78,East,EAST,Delhi(State),EST
+166,7,Delhi,79,New Delhi,NEW DELHI,Delhi(State),NDL
+167,7,Delhi,80,North,NORTH,Delhi(State),NRD
+168,7,Delhi,81,North East,NORTH EAST,Delhi(State),NED
+169,7,Delhi,82,North West,NORTH WEST,Delhi(State),NWD
+170,7,Delhi,671,Shahdara,SHAHDARA,Delhi(State),HHD
+171,7,Delhi,83,South,SOUTH,Delhi(State),SDL
+172,7,Delhi,670,South East,SOUTH EAST,Delhi(State),STS
+173,7,Delhi,84,South West,SOUTH WEST,Delhi(State),SWD
+174,7,Delhi,85,West,WEST,Delhi(State),WSD
+175,30,Goa,551,North Goa,NORTH GOA,Goa(State),NGO
+176,30,Goa,552,South Goa,SOUTH GOA,Goa(State),SGO
+177,24,Gujarat,438,Ahmedabad,AHMEDABAD,Gujarat(State),AHM
+178,24,Gujarat,439,Amreli,AMRELI,Gujarat(State),ARL
+179,24,Gujarat,440,Anand,ANAND,Gujarat(State),ANA
+180,24,Gujarat,672,Arvalli,,Gujarat(State),RVL
+181,24,Gujarat,441,Banas Kantha,BANAS KANTHA,Gujarat(State),BKT
+182,24,Gujarat,442,Bharuch,BHARUCH,Gujarat(State),BRC
+183,24,Gujarat,443,Bhavnagar,BHAVNAGAR,Gujarat(State),BHV
+184,24,Gujarat,676,Botad,BOTAD,Gujarat(State),BTD
+185,24,Gujarat,668,Chhotaudepur,CHHOTAUDEPUR,Gujarat(State),CUP
+186,24,Gujarat,445,Dahod,DAHOD,Gujarat(State),DHD
+187,24,Gujarat,444,Dangs,DANGS,Gujarat(State),DAN
+188,24,Gujarat,674,Devbhumi Dwarka,DEVBHUMI DWARKA,Gujarat(State),DVB
+189,24,Gujarat,446,Gandhinagar,GANDHINAGAR,Gujarat(State),GNR
+190,24,Gujarat,675,Gir Somnath,GIR SOMNATH,Gujarat(State),GRS
+191,24,Gujarat,447,Jamnagar,JAMNAGAR,Gujarat(State),JMN
+192,24,Gujarat,448,Junagadh,JUNAGADH,Gujarat(State),JNG
+193,24,Gujarat,449,Kachchh,KACHCHH,Gujarat(State),KCH
+194,24,Gujarat,450,Kheda,KHEDA,Gujarat(State),KHE
+195,24,Gujarat,451,Mahesana,MAHESANA,Gujarat(State),MHN
+196,24,Gujarat,669,Mahisagar,???????,Gujarat(State),MSG
+197,24,Gujarat,673,Morbi,MORBI,Gujarat(State),MRI
+198,24,Gujarat,452,Narmada,NARMADA,Gujarat(State),NRM
+199,24,Gujarat,453,Navsari,NAVSARI,Gujarat(State),NVS
+200,24,Gujarat,454,Panch Mahals,PANCH MAHALS,Gujarat(State),PMS
+201,24,Gujarat,455,Patan,PATAN,Gujarat(State),PAT
+202,24,Gujarat,456,Porbandar,PORBANDAR,Gujarat(State),PRB
+203,24,Gujarat,457,Rajkot,RAJKOT,Gujarat(State),RJK
+204,24,Gujarat,458,Sabar Kantha,SABAR KANTHA,Gujarat(State),SKA
+205,24,Gujarat,459,Surat,SURAT,Gujarat(State),SRT
+206,24,Gujarat,460,Surendranagar,SURENDRANAGAR,Gujarat(State),SUR
+207,24,Gujarat,641,Tapi,,Gujarat(State),TAP
+208,24,Gujarat,461,Vadodara,VADODARA,Gujarat(State),VDR
+209,24,Gujarat,462,Valsad,VALSAD,Gujarat(State),VLS
+210,24,Gujarat,789,Vav-Tharad,??? ????,Gujarat(State),
+211,6,Haryana,58,Ambala,AMBALA,Haryana(State),AMB
+212,6,Haryana,59,Bhiwani,BHIWANI,Haryana(State),BHW
+213,6,Haryana,701,Charkhi Dadri,CHARKHI DADRI,Haryana(State),HRK
+214,6,Haryana,60,Faridabad,FARIDABAD,Haryana(State),FRB
+215,6,Haryana,61,Fatehabad,FATEHABAD,Haryana(State),FTB
+216,6,Haryana,62,Gurugram,GURUGRAM,Haryana(State),GRG
+217,6,Haryana,63,Hisar,HISAR,Haryana(State),HSR
+218,6,Haryana,64,Jhajjar,JHAJJAR,Haryana(State),JHJ
+219,6,Haryana,65,Jind,JIND,Haryana(State),JND
+220,6,Haryana,66,Kaithal,KAITHAL,Haryana(State),KTL
+221,6,Haryana,67,Karnal,KARNAL,Haryana(State),KRL
+222,6,Haryana,68,Kurukshetra,KURUKSHETRA,Haryana(State),KRK
+223,6,Haryana,69,Mahendragarh,MAHENDRAGARH,Haryana(State),MGH
+224,6,Haryana,604,Nuh,????,Haryana(State),MWT
+225,6,Haryana,619,Palwal,,Haryana(State),PWL
+226,6,Haryana,70,Panchkula,PANCHKULA,Haryana(State),PNK
+227,6,Haryana,71,Panipat,PANIPAT,Haryana(State),PNP
+228,6,Haryana,72,Rewari,REWARI,Haryana(State),RWR
+229,6,Haryana,73,Rohtak,ROHTAK,Haryana(State),RHT
+230,6,Haryana,74,Sirsa,SIRSA,Haryana(State),SRS
+231,6,Haryana,75,Sonipat,SONIPAT,Haryana(State),SNP
+232,6,Haryana,76,Yamunanagar,YAMUNANAGAR,Haryana(State),YMN
+233,2,Himachal Pradesh,15,Bilaspur,BILASPUR,Himachal Pradesh(State),BLS
+234,2,Himachal Pradesh,16,Chamba,CHAMBA,Himachal Pradesh(State),CHM
+235,2,Himachal Pradesh,17,Hamirpur,HAMIRPUR,Himachal Pradesh(State),HMP
+236,2,Himachal Pradesh,18,Kangra,KANGRA,Himachal Pradesh(State),KNG
+237,2,Himachal Pradesh,19,Kinnaur,KINNAUR,Himachal Pradesh(State),KIN
+238,2,Himachal Pradesh,20,Kullu,KULLU,Himachal Pradesh(State),KUL
+239,2,Himachal Pradesh,21,Lahaul And Spiti,Lahaul and Spiti,Himachal Pradesh(State),LAS
+240,2,Himachal Pradesh,22,Mandi,MANDI,Himachal Pradesh(State),MND
+241,2,Himachal Pradesh,23,Shimla,SHIMLA,Himachal Pradesh(State),SHM
+242,2,Himachal Pradesh,24,Sirmaur,SIRMAUR,Himachal Pradesh(State),SRM
+243,2,Himachal Pradesh,25,Solan,SOLAN,Himachal Pradesh(State),SLN
+244,2,Himachal Pradesh,26,Una,UNA,Himachal Pradesh(State),UNA
+245,1,Jammu And Kashmir,1,Anantnag,ANANTNAG,Jammu And Kashmir(State),ATG
+246,1,Jammu And Kashmir,623,Bandipora,BANDIPORA,Jammu And Kashmir(State),BDP
+247,1,Jammu And Kashmir,3,Baramulla,BARAMULLA,Jammu And Kashmir(State),BRM
+248,1,Jammu And Kashmir,2,Budgam,,Jammu And Kashmir(State),BDG
+249,1,Jammu And Kashmir,4,Doda,DODA,Jammu And Kashmir(State),DOD
+250,1,Jammu And Kashmir,626,Ganderbal,GANDERBAL,Jammu And Kashmir(State),GDR
+251,1,Jammu And Kashmir,5,Jammu,JAMMU,Jammu And Kashmir(State),JMU
+252,1,Jammu And Kashmir,7,Kathua,KATHUA,Jammu And Kashmir(State),KTH
+253,1,Jammu And Kashmir,620,Kishtwar,,Jammu And Kashmir(State),KHT
+254,1,Jammu And Kashmir,622,Kulgam,KULGAM,Jammu And Kashmir(State),KLG
+255,1,Jammu And Kashmir,8,Kupwara,KUPWARA,Jammu And Kashmir(State),KPW
+256,1,Jammu And Kashmir,10,Poonch,POONCH,Jammu And Kashmir(State),PNC
+257,1,Jammu And Kashmir,11,Pulwama,PULWAMA,Jammu And Kashmir(State),PLW
+258,1,Jammu And Kashmir,12,Rajouri,RAJOURI,Jammu And Kashmir(State),RJR
+259,1,Jammu And Kashmir,621,Ramban,RAMBAN,Jammu And Kashmir(State),RMB
+260,1,Jammu And Kashmir,627,Reasi,REASI,Jammu And Kashmir(State),REA
+261,1,Jammu And Kashmir,624,Samba,SAMBA,Jammu And Kashmir(State),SAM
+262,1,Jammu And Kashmir,625,Shopian,SHOPIAN,Jammu And Kashmir(State),SPN
+263,1,Jammu And Kashmir,13,Srinagar,SRINAGAR,Jammu And Kashmir(State),SRN
+264,1,Jammu And Kashmir,14,Udhampur,UDHAMPUR,Jammu And Kashmir(State),UDM
+265,20,Jharkhand,322,Bokaro,??????,Jharkhand(State),BKR
+266,20,Jharkhand,323,Chatra,????,Jharkhand(State),CHT
+267,20,Jharkhand,324,Deoghar,?????,Jharkhand(State),DGH
+268,20,Jharkhand,325,Dhanbad,?????,Jharkhand(State),DHN
+269,20,Jharkhand,326,Dumka,?????,Jharkhand(State),DMK
+270,20,Jharkhand,327,East Singhbum,?????? ???????,Jharkhand(State),ESM
+271,20,Jharkhand,328,Garhwa,????,Jharkhand(State),GRH
+272,20,Jharkhand,329,Giridih,???????,Jharkhand(State),GIR
+273,20,Jharkhand,330,Godda,??????,Jharkhand(State),GDD
+274,20,Jharkhand,331,Gumla,?????,Jharkhand(State),GML
+275,20,Jharkhand,332,Hazaribagh,????????,Jharkhand(State),HZR
+276,20,Jharkhand,333,Jamtara,???????,Jharkhand(State),JMT
+277,20,Jharkhand,606,Khunti,?????,Jharkhand(State),KNT
+278,20,Jharkhand,334,Koderma,??????,Jharkhand(State),KDR
+279,20,Jharkhand,335,Latehar,???????,Jharkhand(State),LTH
+280,20,Jharkhand,336,Lohardaga,???????,Jharkhand(State),LHR
+281,20,Jharkhand,337,Pakur,?????,Jharkhand(State),PKR
+282,20,Jharkhand,338,Palamu,?????,Jharkhand(State),PLM
+283,20,Jharkhand,607,Ramgarh,?????,Jharkhand(State),RMG
+284,20,Jharkhand,339,Ranchi,?????,Jharkhand(State),RNC
+285,20,Jharkhand,340,Sahebganj,????????,Jharkhand(State),SGJ
+286,20,Jharkhand,341,Saraikela Kharsawan,???????? ???????,Jharkhand(State),SKH
+287,20,Jharkhand,342,Simdega,???????,Jharkhand(State),SMG
+288,20,Jharkhand,343,West Singhbhum,??????? ???????,Jharkhand(State),WSM
+289,29,Karnataka,524,Bagalkote,????????,Karnataka(State),BAG
+290,29,Karnataka,528,Ballari,???????,Karnataka(State),BLL
+291,29,Karnataka,527,Belagavi,???????,Karnataka(State),BLG
+292,29,Karnataka,526,Bengaluru Rural,???????? ?????????,Karnataka(State),BRR
+293,29,Karnataka,631,Bengaluru South,???????? ??????,Karnataka(State),RAM
+294,29,Karnataka,525,Bengaluru Urban,????????,Karnataka(State),BUR
+295,29,Karnataka,529,Bidar,??????,Karnataka(State),BDR
+296,29,Karnataka,531,Chamarajanagar,?????????,Karnataka(State),CHJ
+297,29,Karnataka,630,Chikkaballapura,?????????????,Karnataka(State),CHB
+298,29,Karnataka,532,Chikkamagaluru,???????????,Karnataka(State),CKM
+299,29,Karnataka,533,Chitradurga,??????????,Karnataka(State),CTR
+300,29,Karnataka,534,Dakshina Kannada,?????? ?????,Karnataka(State),DKD
+301,29,Karnataka,535,Davanagere,????????,Karnataka(State),DAV
+302,29,Karnataka,536,Dharwad,??????,Karnataka(State),DRW
+303,29,Karnataka,537,Gadag,???,Karnataka(State),GDG
+304,29,Karnataka,539,Hassan,????,Karnataka(State),HAS
+305,29,Karnataka,540,Haveri,??????,Karnataka(State),HAV
+306,29,Karnataka,538,Kalaburagi,???????,Karnataka(State),KLB
+307,29,Karnataka,541,Kodagu,?????,Karnataka(State),KDG
+308,29,Karnataka,542,Kolar,?????,Karnataka(State),KLR
+309,29,Karnataka,543,Koppal,??????,Karnataka(State),KPL
+310,29,Karnataka,544,Mandya,?????,Karnataka(State),MDY
+311,29,Karnataka,545,Mysuru,??????,Karnataka(State),MYS
+312,29,Karnataka,546,Raichur,???????,Karnataka(State),RCH
+313,29,Karnataka,547,Shivamogga,????????,Karnataka(State),SVM
+314,29,Karnataka,548,Tumakuru,???????,Karnataka(State),TMK
+315,29,Karnataka,549,Udupi,?????,Karnataka(State),UDU
+316,29,Karnataka,550,Uttara Kannada,????? ?????,Karnataka(State),UKD
+317,29,Karnataka,738,Vijayanagara,vijayangara,Karnataka(State),VJY
+318,29,Karnataka,530,Vijayapura,????????,Karnataka(State),VJP
+319,29,Karnataka,635,Yadgir,???????,Karnataka(State),YDG
+320,32,Kerala,554,Alappuzha,???????,Kerala(State),ALZ
+321,32,Kerala,555,Ernakulam,????????,Kerala(State),ERN
+322,32,Kerala,556,Idukki,???????,Kerala(State),IDK
+323,32,Kerala,557,Kannur,????????,Kerala(State),KNU
+324,32,Kerala,558,Kasaragod,??????????,Kerala(State),KSR
+325,32,Kerala,559,Kollam,??????,Kerala(State),KLM
+326,32,Kerala,560,Kottayam,???????,Kerala(State),KTM
+327,32,Kerala,561,Kozhikode,??????????,Kerala(State),KOZ
+328,32,Kerala,562,Malappuram,????????,Kerala(State),MLP
+329,32,Kerala,563,Palakkad,?????????,Kerala(State),PLK
+330,32,Kerala,564,Pathanamthitta,???????????,Kerala(State),PTT
+331,32,Kerala,565,Thiruvananthapuram,?????????????,Kerala(State),TVP
+332,32,Kerala,566,Thrissur,?????????,Kerala(State),TSR
+333,32,Kerala,567,Wayanad,??????,Kerala(State),WAY
+334,37,Ladakh,6,Kargil,KARGIL,Ladakh(State),KRG
+335,37,Ladakh,9,Leh Ladakh,LEH LADAKH,Ladakh(State),LLD
+336,31,Lakshadweep,553,Lakshadweep District,LAKSHADWEEP DISTRICT,Lakshadweep(State),LKS
+337,23,Madhya Pradesh,667,Agar-Malwa,???-?????,Madhya Pradesh(State),AGM
+338,23,Madhya Pradesh,639,Alirajpur,?????????,Madhya Pradesh(State),ALI
+339,23,Madhya Pradesh,390,Anuppur,???????,Madhya Pradesh(State),ANP
+340,23,Madhya Pradesh,391,Ashoknagar,???????,Madhya Pradesh(State),ANR
+341,23,Madhya Pradesh,392,Balaghat,???????,Madhya Pradesh(State),BGT
+342,23,Madhya Pradesh,393,Barwani,???????,Madhya Pradesh(State),BRW
+343,23,Madhya Pradesh,394,Betul,?????,Madhya Pradesh(State),BTL
+344,23,Madhya Pradesh,395,Bhind,?????,Madhya Pradesh(State),BHN
+345,23,Madhya Pradesh,396,Bhopal,?????,Madhya Pradesh(State),BHP
+346,23,Madhya Pradesh,397,Burhanpur,?????????,Madhya Pradesh(State),BRH
+347,23,Madhya Pradesh,398,Chhatarpur,???????,Madhya Pradesh(State),CRP
+348,23,Madhya Pradesh,399,Chhindwara,??????????,Madhya Pradesh(State),CDW
+349,23,Madhya Pradesh,400,Damoh,????,Madhya Pradesh(State),DMH
+350,23,Madhya Pradesh,401,Datia,?????,Madhya Pradesh(State),DAT
+351,23,Madhya Pradesh,402,Dewas,?????,Madhya Pradesh(State),DWS
+352,23,Madhya Pradesh,403,Dhar,???,Madhya Pradesh(State),DHA
+353,23,Madhya Pradesh,404,Dindori,???????,Madhya Pradesh(State),DND
+354,23,Madhya Pradesh,406,Guna,????,Madhya Pradesh(State),GUN
+355,23,Madhya Pradesh,407,Gwalior,????????,Madhya Pradesh(State),GWL
+356,23,Madhya Pradesh,408,Harda,????,Madhya Pradesh(State),HDA
+357,23,Madhya Pradesh,410,Indore,??????,Madhya Pradesh(State),IND
+358,23,Madhya Pradesh,411,Jabalpur,??????,Madhya Pradesh(State),JBL
+359,23,Madhya Pradesh,412,Jhabua,?????,Madhya Pradesh(State),JHA
+360,23,Madhya Pradesh,413,Katni,????,Madhya Pradesh(State),KTN
+361,23,Madhya Pradesh,405,Khandwa (East Nimar),?????? (????? ??????),Madhya Pradesh(State),ENR
+362,23,Madhya Pradesh,414,Khargone (West Nimar),????? (?????? ?????),Madhya Pradesh(State),KHA
+363,23,Madhya Pradesh,784,Maihar,????,Madhya Pradesh(State),MHR
+364,23,Madhya Pradesh,415,Mandla,?????,Madhya Pradesh(State),MDL
+365,23,Madhya Pradesh,416,Mandsaur,???????,Madhya Pradesh(State),MAN
+366,23,Madhya Pradesh,766,MAUGANJ,?????,Madhya Pradesh(State),MGJ
+367,23,Madhya Pradesh,417,Morena,??????,Madhya Pradesh(State),MRN
+368,23,Madhya Pradesh,409,Narmadapuram,??????????,Madhya Pradesh(State),HSH
+369,23,Madhya Pradesh,418,Narsimhapur,?????????,Madhya Pradesh(State),NRS
+370,23,Madhya Pradesh,419,Neemuch,????,Madhya Pradesh(State),NMC
+371,23,Madhya Pradesh,722,Niwari,??????,Madhya Pradesh(State),NWR
+372,23,Madhya Pradesh,785,Pandhurna,?????????,Madhya Pradesh(State),PND
+373,23,Madhya Pradesh,420,Panna,?????,Madhya Pradesh(State),PNN
+374,23,Madhya Pradesh,421,Raisen,??????,Madhya Pradesh(State),RSN
+375,23,Madhya Pradesh,422,Rajgarh,??????,Madhya Pradesh(State),RJG
+376,23,Madhya Pradesh,423,Ratlam,?????,Madhya Pradesh(State),RTL
+377,23,Madhya Pradesh,424,Rewa,????,Madhya Pradesh(State),REW
+378,23,Madhya Pradesh,425,Sagar,????,Madhya Pradesh(State),SGR
+379,23,Madhya Pradesh,426,Satna,????,Madhya Pradesh(State),STN
+380,23,Madhya Pradesh,427,Sehore,?????,Madhya Pradesh(State),SEH
+381,23,Madhya Pradesh,428,Seoni,?????,Madhya Pradesh(State),SEO
+382,23,Madhya Pradesh,429,Shahdol,?????,Madhya Pradesh(State),SHD
+383,23,Madhya Pradesh,430,Shajapur,???????,Madhya Pradesh(State),SJR
+384,23,Madhya Pradesh,431,Sheopur,???????,Madhya Pradesh(State),SHP
+385,23,Madhya Pradesh,432,Shivpuri,???????,Madhya Pradesh(State),SVP
+386,23,Madhya Pradesh,433,Sidhi,????,Madhya Pradesh(State),SDH
+387,23,Madhya Pradesh,638,Singrauli,????????,Madhya Pradesh(State),SGL
+388,23,Madhya Pradesh,434,Tikamgarh,???????,Madhya Pradesh(State),TKM
+389,23,Madhya Pradesh,435,Ujjain,??????,Madhya Pradesh(State),UJJ
+390,23,Madhya Pradesh,436,Umaria,??????,Madhya Pradesh(State),UMA
+391,23,Madhya Pradesh,437,Vidisha,??????,Madhya Pradesh(State),VID
+392,27,Maharashtra,466,Ahilyanagar,??????????,Maharashtra(State),AHN
+393,27,Maharashtra,467,Akola,?????,Maharashtra(State),AKO
+394,27,Maharashtra,468,Amravati,???????,Maharashtra(State),AMV
+395,27,Maharashtra,470,Beed,???,Maharashtra(State),BEE
+396,27,Maharashtra,471,Bhandara,??????,Maharashtra(State),BHA
+397,27,Maharashtra,472,Buldhana,???????,Maharashtra(State),BUL
+398,27,Maharashtra,473,Chandrapur,????????,Maharashtra(State),CPR
+399,27,Maharashtra,469,Chhatrapati Sambhajinagar,??????? ?????????,Maharashtra(State),AUR
+400,27,Maharashtra,488,Dharashiv,???????,Maharashtra(State),OSM
+401,27,Maharashtra,474,Dhule,????,Maharashtra(State),DHU
+402,27,Maharashtra,475,Gadchiroli,????????,Maharashtra(State),GDC
+403,27,Maharashtra,476,Gondia,???????,Maharashtra(State),GON
+404,27,Maharashtra,477,Hingoli,???????,Maharashtra(State),HIN
+405,27,Maharashtra,478,Jalgaon,?????,Maharashtra(State),JLG
+406,27,Maharashtra,479,Jalna,?????,Maharashtra(State),JAL
+407,27,Maharashtra,480,Kolhapur,?????????,Maharashtra(State),KLP
+408,27,Maharashtra,481,Latur,?????,Maharashtra(State),LTR
+409,27,Maharashtra,482,Mumbai,?????,Maharashtra(State),MMB
+410,27,Maharashtra,483,Mumbai Suburban,????? ?????,Maharashtra(State),MMS
+411,27,Maharashtra,484,Nagpur,??????,Maharashtra(State),NGP
+412,27,Maharashtra,485,Nanded,??????,Maharashtra(State),NAN
+413,27,Maharashtra,486,Nandurbar,????????,Maharashtra(State),NNR
+414,27,Maharashtra,487,Nashik,?????,Maharashtra(State),NSH
+415,27,Maharashtra,665,Palghar,?????,Maharashtra(State),PLG
+416,27,Maharashtra,489,Parbhani,?????,Maharashtra(State),PBN
+417,27,Maharashtra,490,Pune,????,Maharashtra(State),PUN
+418,27,Maharashtra,491,Raigad,?????,Maharashtra(State),RGD
+419,27,Maharashtra,492,Ratnagiri,?????????,Maharashtra(State),RTN
+420,27,Maharashtra,493,Sangli,??????,Maharashtra(State),SNG
+421,27,Maharashtra,494,Satara,??????,Maharashtra(State),SAT
+422,27,Maharashtra,495,Sindhudurg,??????????,Maharashtra(State),SIN
+423,27,Maharashtra,496,Solapur,???????,Maharashtra(State),SOL
+424,27,Maharashtra,497,Thane,????,Maharashtra(State),THN
+425,27,Maharashtra,498,Wardha,?????,Maharashtra(State),WRD
+426,27,Maharashtra,499,Washim,?????,Maharashtra(State),WSH
+427,27,Maharashtra,500,Yavatmal,??????,Maharashtra(State),YVT
+428,14,Manipur,252,Bishnupur,BISHNUPUR,Manipur(State),BSH
+429,14,Manipur,253,Chandel,CHANDEL,Manipur(State),CHA
+430,14,Manipur,254,Churachandpur,CHURACHANDPUR,Manipur(State),CHC
+431,14,Manipur,255,Imphal East,IMPHAL EAST,Manipur(State),IME
+432,14,Manipur,256,Imphal West,IMPHAL WEST,Manipur(State),IMW
+433,14,Manipur,713,Jiribam,,Manipur(State),JRB
+434,14,Manipur,711,Kakching,,Manipur(State),KKC
+435,14,Manipur,717,Kamjong,,Manipur(State),KMJ
+436,14,Manipur,712,Kangpokpi,,Manipur(State),KNP
+437,14,Manipur,714,Noney,NONEY,Manipur(State),NNY
+438,14,Manipur,715,Pherzawl,,Manipur(State),PHR
+439,14,Manipur,257,Senapati,SENAPATI,Manipur(State),SNT
+440,14,Manipur,258,Tamenglong,TAMENGLONG,Manipur(State),TMN
+441,14,Manipur,716,Tengnoupal,TENGNOUPAL,Manipur(State),TNG
+442,14,Manipur,259,Thoubal,THOUBAL,Manipur(State),THB
+443,14,Manipur,260,Ukhrul,UKHRUL,Manipur(State),UKH
+444,17,Meghalaya,740,Eastern West Khasi Hills,,Meghalaya(State),EWK
+445,17,Meghalaya,273,East Garo Hills,EAST GARO HILLS,Meghalaya(State),EGH
+446,17,Meghalaya,657,East Jaintia Hills,EAST JAINTIA HILLS,Meghalaya(State),EJH
+447,17,Meghalaya,274,East Khasi Hills,EAST KHASI HILLS,Meghalaya(State),EKH
+448,17,Meghalaya,656,North Garo Hills,NORTH GARO HILLS,Meghalaya(State),NGH
+449,17,Meghalaya,276,Ri Bhoi,RI BHOI,Meghalaya(State),RGH
+450,17,Meghalaya,277,South Garo Hills,SOUTH GARO HILLS,Meghalaya(State),SGH
+451,17,Meghalaya,663,South West Garo Hills,SOUTH WEST GARO HILLS,Meghalaya(State),SWG
+452,17,Meghalaya,658,South West Khasi Hills,SOUTH WEST KHASI HILLS,Meghalaya(State),SWK
+453,17,Meghalaya,278,West Garo Hills,WEST GARO HILLS,Meghalaya(State),WGH
+454,17,Meghalaya,275,West Jaintia Hills,WEST JAINTIA HILLS,Meghalaya(State),WJH
+455,17,Meghalaya,279,West Khasi Hills,WEST KHASI HILLS,Meghalaya(State),WKA
+456,15,Mizoram,261,Aizawl,AIZAWL,Mizoram(State),AIZ
+457,15,Mizoram,262,Champhai,CHAMPHAI,Mizoram(State),CPH
+458,15,Mizoram,726,Hnahthial,,Mizoram(State),HNH
+459,15,Mizoram,728,Khawzawl,KHAWZAWL,Mizoram(State),KHW
+460,15,Mizoram,263,Kolasib,KOLASIB,Mizoram(State),KLS
+461,15,Mizoram,264,Lawngtlai,LAWNGTLAI,Mizoram(State),LWN
+462,15,Mizoram,265,Lunglei,LUNGLEI,Mizoram(State),LNG
+463,15,Mizoram,266,Mamit,MAMIT,Mizoram(State),MMT
+464,15,Mizoram,727,Saitual,SAITUAL,Mizoram(State),STL
+465,15,Mizoram,268,Serchhip,SERCHHIP,Mizoram(State),SER
+466,15,Mizoram,267,Siaha,Siaha,Mizoram(State),SAI
+467,13,Nagaland,758,Chumoukedima,Chumoukedima,Nagaland(State),CKD
+468,13,Nagaland,244,Dimapur,DIMAPUR,Nagaland(State),DMP
+469,13,Nagaland,614,Kiphire,,Nagaland(State),KIP
+470,13,Nagaland,245,Kohima,KOHIMA,Nagaland(State),KHM
+471,13,Nagaland,615,Longleng,,Nagaland(State),LLG
+472,13,Nagaland,788,Meluri,Meluri,Nagaland(State),
+473,13,Nagaland,246,Mokokchung,MOKOKCHUNG,Nagaland(State),MKK
+474,13,Nagaland,247,Mon,MON,Nagaland(State),MON
+475,13,Nagaland,764,Niuland,Niuland,Nagaland(State),NLN
+476,13,Nagaland,736,Noklak,Noklak,Nagaland(State),NKL
+477,13,Nagaland,613,Peren,,Nagaland(State),PER
+478,13,Nagaland,248,Phek,PHEK,Nagaland(State),PHK
+479,13,Nagaland,765,Shamator,Shamator,Nagaland(State),SMR
+480,13,Nagaland,757,Tseminyu,Tseminyu,Nagaland(State),TSM
+481,13,Nagaland,249,Tuensang,TUENSANG,Nagaland(State),TNS
+482,13,Nagaland,250,Wokha,WOKHA,Nagaland(State),WKH
+483,13,Nagaland,251,Zunheboto,ZUNHEBOTO,Nagaland(State),ZNH
+484,21,Odisha,344,Angul,??????,Odisha(State),ANU
+485,21,Odisha,345,Balangir,BALANGIR,Odisha(State),BLN
+486,21,Odisha,346,Balasore,????????,Odisha(State),BLW
+487,21,Odisha,347,Bargarh,BARGARH,Odisha(State),BRG
+488,21,Odisha,348,Bhadrak,BHADRAK,Odisha(State),BDK
+489,21,Odisha,349,Boudh,BOUDH,Odisha(State),BDH
+490,21,Odisha,350,Cuttack,CUTTACK,Odisha(State),CTT
+491,21,Odisha,351,Deogarh,DEOGARH,Odisha(State),DGR
+492,21,Odisha,352,Dhenkanal,DHENKANAL,Odisha(State),DHK
+493,21,Odisha,353,Gajapati,GAJAPATI,Odisha(State),GJP
+494,21,Odisha,354,Ganjam,GANJAM,Odisha(State),GNJ
+495,21,Odisha,355,Jagatsinghapur,JAGATSINGHAPUR,Odisha(State),JGT
+496,21,Odisha,356,Jajpur,??????,Odisha(State),JJP
+497,21,Odisha,357,Jharsuguda,JHARSUGUDA,Odisha(State),JHR
+498,21,Odisha,358,Kalahandi,KALAHANDI,Odisha(State),KLH
+499,21,Odisha,359,Kandhamal,KANDHAMAL,Odisha(State),KNM
+500,21,Odisha,360,Kendrapara,KENDRAPARA,Odisha(State),KND
+501,21,Odisha,361,Keonjhar,Kendujhar,Odisha(State),KNH
+502,21,Odisha,362,Khordha,KHORDHA,Odisha(State),KHD
+503,21,Odisha,363,Koraput,KORAPUT,Odisha(State),KRP
+504,21,Odisha,364,Malkangiri,MALKANGIRI,Odisha(State),MLK
+505,21,Odisha,365,Mayurbhanj,MAYURBHANJ,Odisha(State),MYR
+506,21,Odisha,366,Nabarangpur,NABARANGPUR,Odisha(State),NBR
+507,21,Odisha,367,Nayagarh,NAYAGARH,Odisha(State),NYG
+508,21,Odisha,368,Nuapada,NUAPADA,Odisha(State),NPD
+509,21,Odisha,369,Puri,PURI,Odisha(State),PUR
+510,21,Odisha,370,Rayagada,RAYAGADA,Odisha(State),RYG
+511,21,Odisha,371,Sambalpur,SAMBALPUR,Odisha(State),SMB
+512,21,Odisha,372,Sonepur,SONEPUR,Odisha(State),SNE
+513,21,Odisha,373,Sundargarh,SUNDARGARH,Odisha(State),SDG
+514,34,Puducherry,598,Karaikal,??????????,Puducherry(State),KKL
+515,34,Puducherry,600,Puducherry,??????????,Puducherry(State),PON
+516,3,Punjab,27,Amritsar,AMRITSAR,Punjab(State),AMT
+517,3,Punjab,605,Barnala,,Punjab(State),BNL
+518,3,Punjab,28,Bathinda,BATHINDA,Punjab(State),BTH
+519,3,Punjab,29,Faridkot,FARIDKOT,Punjab(State),FRD
+520,3,Punjab,30,Fatehgarh Sahib,FATEHGARH SAHIB,Punjab(State),FTG
+521,3,Punjab,651,Fazilka,,Punjab(State),FAZ
+522,3,Punjab,31,Ferozepur,FEROZEPUR,Punjab(State),FRZ
+523,3,Punjab,32,Gurdaspur,GURDASPUR,Punjab(State),GRD
+524,3,Punjab,33,Hoshiarpur,HOSHIARPUR,Punjab(State),HSP
+525,3,Punjab,34,Jalandhar,JALANDHAR,Punjab(State),JLN
+526,3,Punjab,35,Kapurthala,KAPURTHALA,Punjab(State),KPR
+527,3,Punjab,36,Ludhiana,???????,Punjab(State),LDH
+528,3,Punjab,737,Malerkotla,,Punjab(State),MLR
+529,3,Punjab,37,Mansa,?????,Punjab(State),MNS
+530,3,Punjab,38,Moga,MOGA,Punjab(State),MOG
+531,3,Punjab,662,Pathankot,PATHANKOT,Punjab(State),PTK
+532,3,Punjab,41,Patiala,PATIALA,Punjab(State),PTL
+533,3,Punjab,42,Rupnagar,??????,Punjab(State),RPN
+534,3,Punjab,43,Sangrur,SANGRUR,Punjab(State),SNR
+535,3,Punjab,608,S.A.S Nagar,,Punjab(State),SSR
+536,3,Punjab,40,Shahid Bhagat Singh Nagar,Shahid Bhagat Singh Nagar,Punjab(State),NWN
+537,3,Punjab,39,Sri Muktsar Sahib,???? ?????? ?????,Punjab(State),SMT
+538,3,Punjab,609,Tarn Taran,tarn taran,Punjab(State),TAR
+539,8,Rajasthan,86,Ajmer,AJMER,Rajasthan(State),AJM
+540,8,Rajasthan,87,Alwar,ALWAR,Rajasthan(State),ALW
+541,8,Rajasthan,775,Balotra,???????,Rajasthan(State),BLT
+542,8,Rajasthan,88,Banswara,BANSWARA,Rajasthan(State),BNS
+543,8,Rajasthan,89,Baran,BARAN,Rajasthan(State),BRN
+544,8,Rajasthan,90,Barmer,BARMER,Rajasthan(State),BMR
+545,8,Rajasthan,774,Beawar,???????,Rajasthan(State),BWR
+546,8,Rajasthan,91,Bharatpur,BHARATPUR,Rajasthan(State),BTR
+547,8,Rajasthan,92,Bhilwara,BHILWARA,Rajasthan(State),BHL
+548,8,Rajasthan,93,Bikaner,BIKANER,Rajasthan(State),BIK
+549,8,Rajasthan,94,Bundi,BUNDI,Rajasthan(State),BND
+550,8,Rajasthan,95,Chittorgarh,CHITTORGARH,Rajasthan(State),CGH
+551,8,Rajasthan,96,Churu,CHURU,Rajasthan(State),CHR
+552,8,Rajasthan,97,Dausa,DAUSA,Rajasthan(State),DAS
+553,8,Rajasthan,767,Deeg,???,Rajasthan(State),DEE
+554,8,Rajasthan,98,Dholpur,DHOLPUR,Rajasthan(State),DLP
+555,8,Rajasthan,768,Didwana-Kuchaman,???????-??????,Rajasthan(State),DDW
+556,8,Rajasthan,99,Dungarpur,DUNGARPUR,Rajasthan(State),DNG
+557,8,Rajasthan,100,Ganganagar,GANGANAGAR,Rajasthan(State),GNG
+558,8,Rajasthan,101,Hanumangarh,HANUMANGARH,Rajasthan(State),HGH
+559,8,Rajasthan,102,Jaipur,JAIPUR,Rajasthan(State),JPR
+560,8,Rajasthan,103,Jaisalmer,JAISALMER,Rajasthan(State),JSL
+561,8,Rajasthan,104,Jalore,JALORE,Rajasthan(State),JLR
+562,8,Rajasthan,105,Jhalawar,JHALAWAR,Rajasthan(State),JHL
+563,8,Rajasthan,106,Jhunjhunu,JHUNJHUNU,Rajasthan(State),JHN
+564,8,Rajasthan,107,Jodhpur,JODHPUR,Rajasthan(State),JDH
+565,8,Rajasthan,108,Karauli,KARAULI,Rajasthan(State),KAR
+566,8,Rajasthan,770,Khairthal-Tijara,?????-??????,Rajasthan(State),KTJ
+567,8,Rajasthan,109,Kota,KOTA,Rajasthan(State),KOT
+568,8,Rajasthan,782,Kotputli-Behror,????????-?????,Rajasthan(State),KTP
+569,8,Rajasthan,110,Nagaur,NAGAUR,Rajasthan(State),NGR
+570,8,Rajasthan,111,Pali,PALI,Rajasthan(State),PAL
+571,8,Rajasthan,772,Phalodi,??????,Rajasthan(State),PHL
+572,8,Rajasthan,629,Pratapgarh,PRATAPGARH,Rajasthan(State),PPG
+573,8,Rajasthan,112,Rajsamand,RAJSAMAND,Rajasthan(State),RJS
+574,8,Rajasthan,777,Salumbar,????????,Rajasthan(State),SLR
+575,8,Rajasthan,113,Sawai Madhopur,SAWAI MADHOPUR,Rajasthan(State),SMP
+576,8,Rajasthan,114,Sikar,SIKAR,Rajasthan(State),SKR
+577,8,Rajasthan,115,Sirohi,SIROHI,Rajasthan(State),SRH
+578,8,Rajasthan,116,Tonk,TONK,Rajasthan(State),TNK
+579,8,Rajasthan,117,Udaipur,UDAIPUR,Rajasthan(State),UDP
+580,11,Sikkim,225,Gangtok,Gangtok,Sikkim(State),EDT
+581,11,Sikkim,228,Gyalshing,Gyalshing,Sikkim(State),WDT
+582,11,Sikkim,226,Mangan,Mangan,Sikkim(State),NDT
+583,11,Sikkim,227,Namchi,Namchi,Sikkim(State),SDT
+584,11,Sikkim,741,Pakyong,Pakyong,Sikkim(State),PKY
+585,11,Sikkim,742,Soreng,Soreng,Sikkim(State),GNS
+586,33,Tamil Nadu,610,Ariyalur,????????,Tamil Nadu(State),ARI
+587,33,Tamil Nadu,730,Chengalpattu,????????????,Tamil Nadu(State),CGL
+588,33,Tamil Nadu,568,Chennai,CHENNAI,Tamil Nadu(State),CHE
+589,33,Tamil Nadu,569,Coimbatore,COIMBATORE,Tamil Nadu(State),CMT
+590,33,Tamil Nadu,570,Cuddalore,CUDDALORE,Tamil Nadu(State),CDL
+591,33,Tamil Nadu,571,Dharmapuri,DHARMAPURI,Tamil Nadu(State),DRM
+592,33,Tamil Nadu,572,Dindigul,DINDIGUL,Tamil Nadu(State),DIN
+593,33,Tamil Nadu,573,Erode,ERODE,Tamil Nadu(State),ERO
+594,33,Tamil Nadu,729,Kallakurichi,??????????????,Tamil Nadu(State),KLL
+595,33,Tamil Nadu,574,Kancheepuram,KANCHIPURAM,Tamil Nadu(State),KCP
+596,33,Tamil Nadu,575,Kanniyakumari,KANNIYAKUMARI,Tamil Nadu(State),KNY
+597,33,Tamil Nadu,576,Karur,KARUR,Tamil Nadu(State),KRR
+598,33,Tamil Nadu,577,Krishnagiri,KRISHNAGIRI,Tamil Nadu(State),KHN
+599,33,Tamil Nadu,578,Madurai,MADURAI,Tamil Nadu(State),MDR
+600,33,Tamil Nadu,735,Mayiladuthurai,,Tamil Nadu(State),MYL
+601,33,Tamil Nadu,579,Nagapattinam,NAGAPATTINAM,Tamil Nadu(State),NPM
+602,33,Tamil Nadu,580,Namakkal,NAMAKKAL,Tamil Nadu(State),NMK
+603,33,Tamil Nadu,581,Perambalur,PERAMBALUR,Tamil Nadu(State),PRM
+604,33,Tamil Nadu,582,Pudukkottai,PUDUKKOTTAI,Tamil Nadu(State),PDK
+605,33,Tamil Nadu,583,Ramanathapuram,RAMANATHAPURAM,Tamil Nadu(State),RMN
+606,33,Tamil Nadu,731,Ranipet,????????????,Tamil Nadu(State),RNP
+607,33,Tamil Nadu,584,Salem,SALEM,Tamil Nadu(State),SLM
+608,33,Tamil Nadu,585,Sivaganga,SIVAGANGA,Tamil Nadu(State),SGG
+609,33,Tamil Nadu,733,Tenkasi,????????,Tamil Nadu(State),TKS
+610,33,Tamil Nadu,586,Thanjavur,THANJAVUR,Tamil Nadu(State),TJV
+611,33,Tamil Nadu,588,Theni,THENI,Tamil Nadu(State),THE
+612,33,Tamil Nadu,587,The Nilgiris,THE NILGIRIS,Tamil Nadu(State),NIL
+613,33,Tamil Nadu,589,Thiruvallur,THIRUVALLUR,Tamil Nadu(State),TRV
+614,33,Tamil Nadu,590,Thiruvarur,THIRUVARUR,Tamil Nadu(State),TVV
+615,33,Tamil Nadu,594,Thoothukkudi,Thoothukkudi,Tamil Nadu(State),TUT
+616,33,Tamil Nadu,591,Tiruchirappalli,TIRUCHIRAPPALLI,Tamil Nadu(State),TRC
+617,33,Tamil Nadu,592,Tirunelveli,TIRUNELVELI,Tamil Nadu(State),TRN
+618,33,Tamil Nadu,732,Tirupathur,?????????????,Tamil Nadu(State),TPR
+619,33,Tamil Nadu,634,Tiruppur,TIRUPPUR,Tamil Nadu(State),TRR
+620,33,Tamil Nadu,593,Tiruvannamalai,TIRUVANNAMALAI,Tamil Nadu(State),TVN
+621,33,Tamil Nadu,595,Vellore,VELLORE,Tamil Nadu(State),VEL
+622,33,Tamil Nadu,596,Viluppuram,VILLUPURAM,Tamil Nadu(State),VIL
+623,33,Tamil Nadu,597,Virudhunagar,VIRUDHUNAGAR,Tamil Nadu(State),VIR
+624,36,Telangana,501,Adilabad,?????????,Telangana(State),ADI
+625,36,Telangana,690,Bhadradri Kothagudem,????????? ??????????,Telangana(State),BHD
+626,36,Telangana,686,Hanumakonda,????????,Telangana(State),WRN
+627,36,Telangana,507,Hyderabad,??????????,Telangana(State),HYD
+628,36,Telangana,681,Jagitial,????????,Telangana(State),JGI
+629,36,Telangana,689,Jangoan,?????,Telangana(State),JNN
+630,36,Telangana,687,Jayashankar Bhupalapally,??????? ??????????,Telangana(State),JYS
+631,36,Telangana,695,Jogulamba Gadwal,???????? ??????,Telangana(State),JGL
+632,36,Telangana,685,Kamareddy,??????????,Telangana(State),KMD
+633,36,Telangana,508,Karimnagar,????????,Telangana(State),KRM
+634,36,Telangana,509,Khammam,?????,Telangana(State),KMM
+635,36,Telangana,699,Kumuram Bheem Asifabad,?????? ???? ?????????,Telangana(State),KMB
+636,36,Telangana,688,Mahabubabad,??????????,Telangana(State),MHD
+637,36,Telangana,512,Mahabubnagar,?????? ????,Telangana(State),MAH
+638,36,Telangana,684,Mancherial,??????????,Telangana(State),MNC
+639,36,Telangana,513,Medak,?????,Telangana(State),MDK
+640,36,Telangana,700,Medchal Malkajgiri,??????? ???????????,Telangana(State),MDC
+641,36,Telangana,720,Mulugu,??????,Telangana(State),MLG
+642,36,Telangana,694,Nagarkurnool,????? ???????,Telangana(State),NGK
+643,36,Telangana,514,Nalgonda,???????,Telangana(State),NLG
+644,36,Telangana,721,Narayanpet,??????? ????,Telangana(State),NRN
+645,36,Telangana,680,Nirmal,???????,Telangana(State),NRL
+646,36,Telangana,516,Nizamabad,??????????,Telangana(State),NIZ
+647,36,Telangana,682,Peddapalli,??????????,Telangana(State),PDD
+648,36,Telangana,683,Rajanna Sircilla,?????? ?????????,Telangana(State),RJC
+649,36,Telangana,518,Ranga Reddy,???? ??????,Telangana(State),RNG
+650,36,Telangana,691,Sangareddy,??????????,Telangana(State),SND
+651,36,Telangana,692,Siddipet,?????????,Telangana(State),SDD
+652,36,Telangana,696,Suryapet,?????????,Telangana(State),SRY
+653,36,Telangana,698,Vikarabad,??????????,Telangana(State),VKR
+654,36,Telangana,693,Wanaparthy,???????,Telangana(State),WNP
+655,36,Telangana,522,Warangal,??????,Telangana(State),WAR
+656,36,Telangana,697,Yadadri Bhuvanagiri,??????? ????????,Telangana(State),YDD
+657,38,Dadra and Nagar Haveli and Daman and Diu,465,Dadra And Nagar Haveli,DADRA AND NAGAR HAVELI,The Dadra And Nagar Haveli And Daman And Diu(State),DNH
+658,38,Dadra and Nagar Haveli and Daman and Diu,463,Daman,DAMAN,The Dadra And Nagar Haveli And Daman And Diu(State),DMN
+659,38,Dadra and Nagar Haveli and Daman and Diu,464,Diu,DIU,The Dadra And Nagar Haveli And Daman And Diu(State),DIU
+660,16,Tripura,269,Dhalai,????,Tripura(State),DHL
+661,16,Tripura,654,Gomati,?????,Tripura(State),GOM
+662,16,Tripura,652,Khowai,?????,Tripura(State),KHO
+663,16,Tripura,270,North Tripura,????? ????????,Tripura(State),NTR
+664,16,Tripura,653,Sepahijala,?????????,Tripura(State),SEP
+665,16,Tripura,271,South Tripura,?????? ????????,Tripura(State),STR
+666,16,Tripura,655,Unakoti,??????,Tripura(State),UNK
+667,16,Tripura,272,West Tripura,?????? ????????,Tripura(State),WTR
+668,5,Uttarakhand,45,Almora,ALMORA,Uttarakhand(State),ALM
+669,5,Uttarakhand,46,Bageshwar,BAGESHWAR,Uttarakhand(State),BGS
+670,5,Uttarakhand,47,Chamoli,CHAMOLI,Uttarakhand(State),CHL
+671,5,Uttarakhand,48,Champawat,CHAMPAWAT,Uttarakhand(State),CHP
+672,5,Uttarakhand,49,Dehradun,DEHRADUN,Uttarakhand(State),DHR
+673,5,Uttarakhand,50,Haridwar,HARIDWAR,Uttarakhand(State),HRD
+674,5,Uttarakhand,51,Nainital,NAINITAL,Uttarakhand(State),NNT
+675,5,Uttarakhand,52,Pauri Garhwal,PAURI GARHWAL,Uttarakhand(State),PGR
+676,5,Uttarakhand,53,Pithoragarh,PITHORAGARH,Uttarakhand(State),PTH
+677,5,Uttarakhand,54,Rudraprayag,???????????,Uttarakhand(State),RPY
+678,5,Uttarakhand,55,Tehri Garhwal,TEHRI GARHWAL,Uttarakhand(State),TGR
+679,5,Uttarakhand,56,Udham Singh Nagar,UDHAM SINGH NAGAR,Uttarakhand(State),USN
+680,5,Uttarakhand,57,Uttarkashi,UTTAR KASHI,Uttarakhand(State),UKS
+681,9,Uttar Pradesh,118,Agra,AGRA,Uttar Pradesh(State),AGR
+682,9,Uttar Pradesh,119,Aligarh,ALIGARH,Uttar Pradesh(State),ALG
+683,9,Uttar Pradesh,121,Ambedkar Nagar,AMBEDKAR NAGAR,Uttar Pradesh(State),AMN
+684,9,Uttar Pradesh,640,Amethi,Amethi,Uttar Pradesh(State),AME
+685,9,Uttar Pradesh,154,Amroha,AMROHA,Uttar Pradesh(State),AMR
+686,9,Uttar Pradesh,122,Auraiya,AURAIYA,Uttar Pradesh(State),ARY
+687,9,Uttar Pradesh,140,Ayodhya,AYODHYA,Uttar Pradesh(State),FZB
+688,9,Uttar Pradesh,123,Azamgarh,AZAMGARH,Uttar Pradesh(State),AZM
+689,9,Uttar Pradesh,124,Baghpat,BAGHPAT,Uttar Pradesh(State),BGP
+690,9,Uttar Pradesh,125,Bahraich,BAHRAICH,Uttar Pradesh(State),BHR
+691,9,Uttar Pradesh,126,Ballia,BALLIA,Uttar Pradesh(State),BAL
+692,9,Uttar Pradesh,127,Balrampur,BALRAMPUR,Uttar Pradesh(State),BRP
+693,9,Uttar Pradesh,128,Banda,BANDA,Uttar Pradesh(State),BAN
+694,9,Uttar Pradesh,129,Bara Banki,BARA BANKI,Uttar Pradesh(State),BRB
+695,9,Uttar Pradesh,130,Bareilly,BAREILLY,Uttar Pradesh(State),BRL
+696,9,Uttar Pradesh,131,Basti,BASTI,Uttar Pradesh(State),BST
+697,9,Uttar Pradesh,179,Bhadohi,BHADOHI,Uttar Pradesh(State),SRD
+698,9,Uttar Pradesh,132,Bijnor,BIJNOR,Uttar Pradesh(State),BJN
+699,9,Uttar Pradesh,133,Budaun,BUDAUN,Uttar Pradesh(State),BDN
+700,9,Uttar Pradesh,134,Bulandshahr,BULANDSHAHR,Uttar Pradesh(State),BLR
+701,9,Uttar Pradesh,135,Chandauli,CHANDAULI,Uttar Pradesh(State),CHN
+702,9,Uttar Pradesh,136,Chitrakoot,CHITRAKOOT,Uttar Pradesh(State),CHK
+703,9,Uttar Pradesh,137,Deoria,DEORIA,Uttar Pradesh(State),DER
+704,9,Uttar Pradesh,138,Etah,ETAH,Uttar Pradesh(State),ETA
+705,9,Uttar Pradesh,139,Etawah,ETAWAH,Uttar Pradesh(State),ETW
+706,9,Uttar Pradesh,141,Farrukhabad,FARRUKHABAD,Uttar Pradesh(State),FKB
+707,9,Uttar Pradesh,142,Fatehpur,FATEHPUR,Uttar Pradesh(State),FTP
+708,9,Uttar Pradesh,143,Firozabad,FIROZABAD,Uttar Pradesh(State),FIR
+709,9,Uttar Pradesh,144,Gautam Buddha Nagar,GAUTAM BUDDHA NAGAR,Uttar Pradesh(State),GBN
+710,9,Uttar Pradesh,145,Ghaziabad,GHAZIABAD,Uttar Pradesh(State),GZB
+711,9,Uttar Pradesh,146,Ghazipur,GHAZIPUR,Uttar Pradesh(State),GZP
+712,9,Uttar Pradesh,147,Gonda,GONDA,Uttar Pradesh(State),GND
+713,9,Uttar Pradesh,148,Gorakhpur,GORAKHPUR,Uttar Pradesh(State),GKP
+714,9,Uttar Pradesh,149,Hamirpur,HAMIRPUR,Uttar Pradesh(State),HRP
+715,9,Uttar Pradesh,661,Hapur,HAPUR,Uttar Pradesh(State),HAP
+716,9,Uttar Pradesh,150,Hardoi,HARDOI,Uttar Pradesh(State),HAR
+717,9,Uttar Pradesh,163,Hathras,HATHRAS,Uttar Pradesh(State),HTR
+718,9,Uttar Pradesh,151,Jalaun,JALAUN,Uttar Pradesh(State),JLU
+719,9,Uttar Pradesh,152,Jaunpur,JAUNPUR,Uttar Pradesh(State),JNP
+720,9,Uttar Pradesh,153,Jhansi,JHANSI,Uttar Pradesh(State),JHS
+721,9,Uttar Pradesh,155,Kannauj,KANNAUJ,Uttar Pradesh(State),KNJ
+722,9,Uttar Pradesh,156,Kanpur Dehat,KANPUR DEHAT,Uttar Pradesh(State),KPD
+723,9,Uttar Pradesh,157,Kanpur Nagar,KANPUR NAGAR,Uttar Pradesh(State),KPN
+724,9,Uttar Pradesh,633,Kasganj,Kasganj,Uttar Pradesh(State),KAS
+725,9,Uttar Pradesh,158,Kaushambi,KAUSHAMBI,Uttar Pradesh(State),KSB
+726,9,Uttar Pradesh,159,Kheri,KHERI,Uttar Pradesh(State),KHR
+727,9,Uttar Pradesh,160,Kushinagar,KUSHINAGAR,Uttar Pradesh(State),KSN
+728,9,Uttar Pradesh,161,Lalitpur,LALITPUR,Uttar Pradesh(State),LLP
+729,9,Uttar Pradesh,162,Lucknow,LUCKNOW,Uttar Pradesh(State),LCK
+730,9,Uttar Pradesh,165,Mahoba,MAHOBA,Uttar Pradesh(State),MHB
+731,9,Uttar Pradesh,164,Mahrajganj,MAHRAJGANJ,Uttar Pradesh(State),MRG
+732,9,Uttar Pradesh,166,Mainpuri,MAINPURI,Uttar Pradesh(State),MPR
+733,9,Uttar Pradesh,167,Mathura,MATHURA,Uttar Pradesh(State),MTH
+734,9,Uttar Pradesh,168,Mau,MAU,Uttar Pradesh(State),MAU
+735,9,Uttar Pradesh,169,Meerut,MEERUT,Uttar Pradesh(State),MRT
+736,9,Uttar Pradesh,170,Mirzapur,?????????,Uttar Pradesh(State),MZP
+737,9,Uttar Pradesh,171,Moradabad,MORADABAD,Uttar Pradesh(State),MRB
+738,9,Uttar Pradesh,172,Muzaffarnagar,MUZAFFARNAGAR,Uttar Pradesh(State),MZN
+739,9,Uttar Pradesh,173,Pilibhit,PILIBHIT,Uttar Pradesh(State),PLB
+740,9,Uttar Pradesh,174,Pratapgarh,PRATAPGARH,Uttar Pradesh(State),PRG
+741,9,Uttar Pradesh,120,Prayagraj,PRAYAGRAJ,Uttar Pradesh(State),ALB
+742,9,Uttar Pradesh,175,Rae Bareli,RAE BARELI,Uttar Pradesh(State),RBL
+743,9,Uttar Pradesh,176,Rampur,RAMPUR,Uttar Pradesh(State),RMP
+744,9,Uttar Pradesh,177,Saharanpur,SAHARANPUR,Uttar Pradesh(State),SHR
+745,9,Uttar Pradesh,659,Sambhal,SAMBHAL,Uttar Pradesh(State),SBL
+746,9,Uttar Pradesh,178,Sant Kabir Nagar,SANT KABIR NAGAR,Uttar Pradesh(State),SKN
+747,9,Uttar Pradesh,180,Shahjahanpur,SHAHJAHANPUR,Uttar Pradesh(State),SJN
+748,9,Uttar Pradesh,660,Shamli,SHAMLI,Uttar Pradesh(State),SML
+749,9,Uttar Pradesh,181,Shrawasti,SHRAWASTI,Uttar Pradesh(State),SHV
+750,9,Uttar Pradesh,182,Siddharthnagar,SIDDHARTHNAGAR,Uttar Pradesh(State),SDN
+751,9,Uttar Pradesh,183,Sitapur,SITAPUR,Uttar Pradesh(State),STP
+752,9,Uttar Pradesh,184,Sonbhadra,SONBHADRA,Uttar Pradesh(State),SBD
+753,9,Uttar Pradesh,185,Sultanpur,SULTANPUR,Uttar Pradesh(State),SLP
+754,9,Uttar Pradesh,186,Unnao,UNNAO,Uttar Pradesh(State),UNO
+755,9,Uttar Pradesh,187,Varanasi,VARANASI,Uttar Pradesh(State),VRN
+756,19,West Bengal,664,Alipurduar,,West Bengal(State),APD
+757,19,West Bengal,305,Bankura,BANKURA,West Bengal(State),BNR
+758,19,West Bengal,307,Birbhum,BIRBHUM,West Bengal(State),BIR
+759,19,West Bengal,308,Cooch Behar,COOCH BEHAR,West Bengal(State),CBH
+760,19,West Bengal,310,Dakshin Dinajpur,DAKSHIN DINAJPUR,West Bengal(State),DPD
+761,19,West Bengal,309,Darjeeling,DARJEELING,West Bengal(State),DRJ
+762,19,West Bengal,312,Hooghly,HOOGHLY,West Bengal(State),HOO
+763,19,West Bengal,313,Howrah,HOWRAH,West Bengal(State),HWR
+764,19,West Bengal,314,Jalpaiguri,JALPAIGURI,West Bengal(State),JLP
+765,19,West Bengal,703,Jhargram,Jhargram,West Bengal(State),GRM
+766,19,West Bengal,702,Kalimpong,KALIMPONG,West Bengal(State),MPN
+767,19,West Bengal,315,Kolkata,KOLKATA,West Bengal(State),KLK
+768,19,West Bengal,316,Malda,MALDA,West Bengal(State),MLD
+769,19,West Bengal,319,Murshidabad,MURSHIDABAD,West Bengal(State),MRS
+770,19,West Bengal,320,Nadia,NADIA,West Bengal(State),NAD
+771,19,West Bengal,303,North 24 Parganas,NORTH TWENTY FOUR PARGANAS,West Bengal(State),S24
+772,19,West Bengal,704,Paschim Bardhaman,PASCHIM BARDHAMAN,West Bengal(State),MBR
+773,19,West Bengal,318,Paschim Medinipur,PASCHIM MEDINIPUR,West Bengal(State),MPW
+774,19,West Bengal,306,Purba Bardhaman,PURBA BARDHAMAN,West Bengal(State),BRD
+775,19,West Bengal,317,Purba Medinipur,PURBA MEDINIPUR,West Bengal(State),MPE
+776,19,West Bengal,321,Purulia,PURULIA,West Bengal(State),PRL
+777,19,West Bengal,304,South 24 Parganas,SOUTH 24 Parganas,West Bengal(State),N24
+778,19,West Bengal,311,Uttar Dinajpur,UTTAR DINAJPUR,West Bengal(State),DPU
